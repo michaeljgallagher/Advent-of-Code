@@ -1,8 +1,7 @@
+import sys
 from itertools import pairwise
 
-with open("02.txt") as f:
-    PROGRAM = f.read().strip()
-
+PROGRAM = sys.stdin.read().strip()
 ROYGBV = {c: i for i, c in enumerate("roygbv")}
 
 
